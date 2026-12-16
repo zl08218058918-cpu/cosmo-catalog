@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" width="280mm" height="300mm">
+<style>text{font-family:Inter,'Inter Display',sans-serif}</style>
+<g transform="translate(140,62)">
+  <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#2E9E44" stroke-width="5"/>
+  <polygon points="0,-26 22.5,-13 22.5,13 0,26 -22.5,13 -22.5,-13" fill="none" stroke="#2E9E44" stroke-width="1.6"/>
+  <path d="M0,-16 C9,-4 13,3 13,9 A13,13 0 0 1 -13,9 C-13,3 -9,-4 0,-16Z" fill="#2E9E44"/>
+  <circle cx="0" cy="-38" r="4" fill="#1C1C1C"/><circle cx="33" cy="19" r="4" fill="#1C1C1C"/><circle cx="-33" cy="19" r="4" fill="#1C1C1C"/>
+</g>
+<text x="140" y="148" text-anchor="middle" font-size="46" font-weight="800" letter-spacing="1" fill="#1C1C1C">PT COSMO</text>
+<text x="140" y="168" text-anchor="middle" font-size="12.5" font-weight="600" letter-spacing="5.2" fill="#2E9E44">INGREDIENTS TRADING</text>
+<line x1="95" y1="182" x2="185" y2="182" stroke="#2E9E44" stroke-width="1.2"/>
+<text x="140" y="198" text-anchor="middle" font-size="10" font-weight="500" fill="#1C1C1C">Bahan Baku Kosmetik · Cosmetic Ingredients</text>
+<text x="140" y="222" text-anchor="middle" font-size="8.2" font-weight="400" fill="#1C1C1C">UV Filter  ·  Pewarna  ·  Silikon  ·  Wax</text>
+<text x="140" y="234" text-anchor="middle" font-size="8.2" font-weight="400" fill="#1C1C1C">Zinc Oxide  ·  Ester  ·  Fragrance</text>
+<text x="140" y="268" text-anchor="middle" font-size="9" font-weight="700" fill="#2E9E44">228+ PRODUK  ·  SAMPEL TERSEDIA</text>
+<text x="140" y="283" text-anchor="middle" font-size="9" font-weight="600" fill="#1C1C1C">WhatsApp +62 XXX-XXXX-XXXX</text>
+</svg>
