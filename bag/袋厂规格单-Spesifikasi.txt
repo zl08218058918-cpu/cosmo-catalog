@@ -11,7 +11,7 @@ Spesifikasi Produksi Tas Spunbond (Non-Woven) PT COSMO
 6. 印刷文件：FINAL-print-A-white-bag.pdf（1:1 实际尺寸，字体已嵌入）
 7. 印刷颜色（请打样对色）：
    - 深绿  #0E5A4B（Logo 的 C、公司名、文字）
-   - 青绿  #1FB3AD（Logo 分子、"228+ PRODUK · SAMPEL TERSEDIA"）
+   - 青绿  #1FB3AD（Logo 分子、"RATUSAN PRODUK · SAMPEL TERSEDIA"）
    - 金黄  #F2B52C（Logo 弧线、分隔线）
    请按以上色值匹配最接近的 Pantone 色号，并提供打样确认。
 8. 背面：不印刷
