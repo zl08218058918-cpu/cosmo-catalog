@@ -1,0 +1,35 @@
+PT COSMO 无纺布手提袋 · 生产规格单
+Spesifikasi Produksi Tas Spunbond (Non-Woven) PT COSMO
+==================================================
+
+【中文】
+1. 尺寸：宽 35 cm × 高 40 cm，底部立体侧边 10 cm
+2. 材料：白色无纺布 80 g/m²（如需更结实可改 100 g/m²）
+3. 提手：同色无纺布提手，长约 55 cm，超声波压合 + 缝线加固
+4. 印刷：丝网印刷，单面（正面），3 色
+5. 印刷区域：28 × 30 cm，居中
+6. 印刷文件：FINAL-print-A-white-bag.pdf（1:1 实际尺寸，字体已嵌入）
+7. 印刷颜色（请打样对色）：
+   - 深绿  #0E5A4B（Logo 的 C、公司名、文字）
+   - 青绿  #1FB3AD（Logo 分子、"228+ PRODUK · SAMPEL TERSEDIA"）
+   - 金黄  #F2B52C（Logo 弧线、分隔线）
+   请按以上色值匹配最接近的 Pantone 色号，并提供打样确认。
+8. 背面：不印刷
+9. 数量：____ 个
+10. 交货日期：____
+
+【Bahasa Indonesia】
+1. Ukuran: lebar 35 cm × tinggi 40 cm, lipatan samping/bawah 10 cm
+2. Bahan: spunbond putih 80 gsm (bisa 100 gsm agar lebih kuat)
+3. Tali: spunbond warna sama, panjang ±55 cm, press ultrasonik + jahit
+4. Cetak: sablon, 1 sisi (depan), 3 warna
+5. Area cetak: 28 × 30 cm, di tengah
+6. File cetak: FINAL-print-A-white-bag.pdf (ukuran asli 1:1, font sudah tertanam)
+7. Warna cetak (mohon proof warna dulu):
+   - Hijau tua  #0E5A4B
+   - Tosca      #1FB3AD
+   - Kuning emas #F2B52C
+   Mohon dicocokkan dengan kode Pantone terdekat dan kirim sampel untuk disetujui.
+8. Sisi belakang: polos (tanpa cetak)
+9. Jumlah: ____ pcs
+10. Tanggal kirim: ____
