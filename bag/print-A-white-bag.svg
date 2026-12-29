@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" width="280mm" height="300mm">
+<svg x="104" y="14" width="72" height="81" viewBox="4 4 82 92"><path d="M53.1 25.3 A28 28 0 1 0 53.1 74.7" fill="none" stroke="#0E5A4B" stroke-width="13"/>
+<path d="M31.3 8.9 A42 42 0 0 1 73.1 24.1" fill="none" stroke="#F2B52C" stroke-width="7" stroke-linecap="round"/>
+<circle cx="73.1" cy="24.1" r="5.6" fill="#F2B52C"/>
+<path d="M75.6 72.3 A42 42 0 0 1 32.7 91.4" fill="none" stroke="#F2B52C" stroke-width="7" stroke-linecap="round"/>
+<path d="M40 50 H74 M57 35 V65" stroke="#1FB3AD" stroke-width="4.5"/>
+<circle cx="40" cy="50" r="6.2" fill="#1FB3AD"/><circle cx="74" cy="50" r="6.2" fill="#1FB3AD"/>
+<circle cx="57" cy="35" r="6.2" fill="#1FB3AD"/><circle cx="57" cy="65" r="6.2" fill="#1FB3AD"/><circle cx="57" cy="50" r="4" fill="#1FB3AD"/></svg>
+<text x="140" y="146" text-anchor="middle" font-family="'Montserrat Brand',Inter,sans-serif" fill="#0E5A4B"><tspan font-size="17" font-weight="700">PT</tspan><tspan dx="5" font-size="52" font-weight="800" letter-spacing=".5">COSMO</tspan></text>
+<text x="140" y="166" text-anchor="middle" font-family="'Montserrat Brand',Inter,sans-serif" font-size="11.5" font-weight="700" letter-spacing="5.6" fill="#0E5A4B">INGREDIENTS TRADING</text>
+<line x1="105" y1="179" x2="175" y2="179" stroke="#F2B52C" stroke-width="1.6" stroke-linecap="round"/>
+<text x="140" y="195" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" font-weight="600" fill="#0E5A4B">Bahan Baku Kosmetik · Cosmetic Ingredients</text>
+<text x="140" y="209" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="400" fill="#0E5A4B">Distributor resmi produsen ternama · Lab formula sendiri</text>
+<text x="140" y="227" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="400" fill="#0E5A4B">Bahan Aktif  ·  Ekstrak  ·  UV Filter</text>
+<text x="140" y="238" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="400" fill="#0E5A4B">Pewarna  ·  Serbuk  ·  Silikon</text>
+<text x="140" y="249" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="400" fill="#0E5A4B">Wax  ·  Ester  ·  Fragrance</text>
+<text x="140" y="271" text-anchor="middle" font-family="'Montserrat Brand',Inter,sans-serif" font-size="9" font-weight="700" letter-spacing=".6" fill="#1FB3AD">RATUSAN PRODUK  ·  SAMPEL TERSEDIA</text>
+<text x="140" y="287" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing=".4" fill="#0E5A4B">ptcosmo.com</text>
+</svg>
